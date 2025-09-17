@@ -1,1 +1,1 @@
-# c
+printf("hello");
